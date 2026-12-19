@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="306" viewBox="0 0 1200 306" role="img" aria-labelledby="t">
-<title id="t">608 contributions in the last year, current streak 1 days, longest streak 14 days</title>
+<title id="t">646 contributions in the last year, current streak 1 days, longest streak 14 days</title>
 <defs>
 <linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset=".55" stop-color="#8b5cf6"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
 </defs>
@@ -18,7 +18,7 @@
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 <rect x=".5" y=".5" width="1199" height="305" rx="16" fill="#070b17" stroke="#1c2745"/>
-<g class="rise" style="animation-delay:0.00s"><text x="108" y="62" class="s" font-size="40" font-weight="800" fill="url(#g)">608</text><text x="108" y="86" class="m" font-size="13" fill="#8392b3">contributions in the last year</text></g>
+<g class="rise" style="animation-delay:0.00s"><text x="108" y="62" class="s" font-size="40" font-weight="800" fill="url(#g)">646</text><text x="108" y="86" class="m" font-size="13" fill="#8392b3">contributions in the last year</text></g>
 <g class="rise" style="animation-delay:0.12s"><text x="370" y="62" class="s" font-size="40" font-weight="800" fill="url(#g)">1</text><text x="370" y="86" class="m" font-size="13" fill="#8392b3">day current streak</text></g>
 <g class="rise" style="animation-delay:0.24s"><text x="632" y="62" class="s" font-size="40" font-weight="800" fill="url(#g)">14</text><text x="632" y="86" class="m" font-size="13" fill="#8392b3">day longest streak</text></g>
 <g class="rise" style="animation-delay:0.36s"><text x="894" y="62" class="s" font-size="40" font-weight="800" fill="url(#g)">Friday</text><text x="894" y="86" class="m" font-size="13" fill="#8392b3">busiest day of the week</text></g>
@@ -133,16 +133,16 @@
 <rect class="cell c0" x="376.0" y="150" width="14" height="14" rx="3.5" style="animation-delay:0.60s"/>
 <rect class="cell c1" x="376.0" y="168" width="14" height="14" rx="3.5" style="animation-delay:0.61s"/>
 <rect class="cell c1" x="376.0" y="186" width="14" height="14" rx="3.5" style="animation-delay:0.62s"/>
-<rect class="cell hot c4" x="376.0" y="204" width="14" height="14" rx="3.5" style="animation-delay:0.63s,2.8s"/>
+<rect class="cell c2" x="376.0" y="204" width="14" height="14" rx="3.5" style="animation-delay:0.63s"/>
 <rect class="cell c0" x="376.0" y="222" width="14" height="14" rx="3.5" style="animation-delay:0.64s"/>
 <rect class="cell c0" x="376.0" y="240" width="14" height="14" rx="3.5" style="animation-delay:0.65s"/>
 <rect class="cell c0" x="394.0" y="132" width="14" height="14" rx="3.5" style="animation-delay:0.61s"/>
 <rect class="cell c0" x="394.0" y="150" width="14" height="14" rx="3.5" style="animation-delay:0.62s"/>
 <rect class="cell c0" x="394.0" y="168" width="14" height="14" rx="3.5" style="animation-delay:0.63s"/>
-<rect class="cell c2" x="394.0" y="186" width="14" height="14" rx="3.5" style="animation-delay:0.64s"/>
+<rect class="cell c1" x="394.0" y="186" width="14" height="14" rx="3.5" style="animation-delay:0.64s"/>
 <rect class="cell c0" x="394.0" y="204" width="14" height="14" rx="3.5" style="animation-delay:0.65s"/>
 <rect class="cell c0" x="394.0" y="222" width="14" height="14" rx="3.5" style="animation-delay:0.66s"/>
-<rect class="cell c2" x="394.0" y="240" width="14" height="14" rx="3.5" style="animation-delay:0.67s"/>
+<rect class="cell c1" x="394.0" y="240" width="14" height="14" rx="3.5" style="animation-delay:0.67s"/>
 <rect class="cell c0" x="412.0" y="132" width="14" height="14" rx="3.5" style="animation-delay:0.63s"/>
 <rect class="cell c0" x="412.0" y="150" width="14" height="14" rx="3.5" style="animation-delay:0.64s"/>
 <rect class="cell c1" x="412.0" y="168" width="14" height="14" rx="3.5" style="animation-delay:0.65s"/>
@@ -378,17 +378,17 @@
 <rect class="cell c0" x="1006.0" y="150" width="14" height="14" rx="3.5" style="animation-delay:1.37s"/>
 <rect class="cell c0" x="1006.0" y="168" width="14" height="14" rx="3.5" style="animation-delay:1.38s"/>
 <rect class="cell c0" x="1006.0" y="186" width="14" height="14" rx="3.5" style="animation-delay:1.39s"/>
-<rect class="cell hot c4" x="1006.0" y="204" width="14" height="14" rx="3.5" style="animation-delay:1.40s,2.5s"/>
+<rect class="cell c2" x="1006.0" y="204" width="14" height="14" rx="3.5" style="animation-delay:1.40s"/>
 <rect class="cell c1" x="1006.0" y="222" width="14" height="14" rx="3.5" style="animation-delay:1.41s"/>
 <rect class="cell c1" x="1006.0" y="240" width="14" height="14" rx="3.5" style="animation-delay:1.42s"/>
 <rect class="cell hot c4" x="1024.0" y="132" width="14" height="14" rx="3.5" style="animation-delay:1.38s,2.8s"/>
-<rect class="cell c2" x="1024.0" y="150" width="14" height="14" rx="3.5" style="animation-delay:1.39s"/>
-<rect class="cell hot c3" x="1024.0" y="168" width="14" height="14" rx="3.5" style="animation-delay:1.40s,2.8s"/>
+<rect class="cell c1" x="1024.0" y="150" width="14" height="14" rx="3.5" style="animation-delay:1.39s"/>
+<rect class="cell c2" x="1024.0" y="168" width="14" height="14" rx="3.5" style="animation-delay:1.40s"/>
 <rect class="cell c1" x="1024.0" y="186" width="14" height="14" rx="3.5" style="animation-delay:1.41s"/>
-<rect class="cell c2" x="1024.0" y="204" width="14" height="14" rx="3.5" style="animation-delay:1.42s"/>
+<rect class="cell c1" x="1024.0" y="204" width="14" height="14" rx="3.5" style="animation-delay:1.42s"/>
 <rect class="cell hot c4" x="1024.0" y="222" width="14" height="14" rx="3.5" style="animation-delay:1.43s,2.8s"/>
-<rect class="cell c2" x="1024.0" y="240" width="14" height="14" rx="3.5" style="animation-delay:1.44s"/>
-<rect class="cell hot c3" x="1042.0" y="132" width="14" height="14" rx="3.5" style="animation-delay:1.40s,3.1s"/>
+<rect class="cell c1" x="1024.0" y="240" width="14" height="14" rx="3.5" style="animation-delay:1.44s"/>
+<rect class="cell c2" x="1042.0" y="132" width="14" height="14" rx="3.5" style="animation-delay:1.40s"/>
 <rect class="cell hot c4" x="1042.0" y="150" width="14" height="14" rx="3.5" style="animation-delay:1.41s,3.1s"/>
 <rect class="cell c1" x="1042.0" y="168" width="14" height="14" rx="3.5" style="animation-delay:1.42s"/>
 <rect class="cell c1" x="1042.0" y="186" width="14" height="14" rx="3.5" style="animation-delay:1.43s"/>
