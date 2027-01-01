@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="152" viewBox="0 0 1200 152" role="img" aria-labelledby="title">
+<title id="title">Full-stack developer · MCA at RVCE · Bengaluru, India</title>
+<defs>
+<pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(25)"><circle cx="5" cy="5" r="3" fill="#010814"/></pattern>
+<radialGradient id="glow"><stop stop-color="#deffff"/><stop offset=".4" stop-color="#25ddff" stop-opacity=".65"/><stop offset="1" stop-color="#00aaff" stop-opacity="0"/></radialGradient>
+</defs>
+<style>
+text{font-family:Arial,Helvetica,sans-serif;font-weight:700;fill:#ffefd6}
+.big{font-weight:900;font-style:italic;stroke:currentColor;stroke-width:1.6;fill:currentColor;letter-spacing:-1px}
+.mono{font-family:Consolas,'Liberation Mono',monospace;letter-spacing:2px}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes charge{50%{opacity:.43}}
+@keyframes travel{to{stroke-dashoffset:-1400}}
+@keyframes bob{50%{transform:translateY(-7px)}}
+.spin{animation:spin 15s linear infinite}
+.pulse{animation:charge 3s ease-in-out infinite}
+.bob{animation:bob 4s ease-in-out infinite}
+.swing{animation:swing 4.5s ease-in-out infinite}@keyframes swing{0%,100%{transform:rotate(9deg)}50%{transform:rotate(-9deg)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+
+<path fill="#051325" d="M0 0H1200V152H0Z"/>
+<path fill="#f42734" d="M0 0H258L180 152H0ZM265 0H274L194 152H186Z"/>
+<path fill="#8a161d" d="M1200 0H1015L938 152H1200Z"/>
+<path fill="url(#dots)" opacity=".42" d="M0 0H216L140 152H0ZM1200 0H1015L938 152H1200Z"/>
+<path stroke="#ffba39" stroke-width="6" d="M1000 -1L922 153M985 -1L908 153"/>
+<g transform="translate(4 3) scale(0.95)" fill="none" stroke="#ffefd6" stroke-width="1.6" opacity=".6">
+<path transform="rotate(0)" d="M0 0H260 M25 0Q20 4.5 22.525000000000002 10.85 M53 0Q42.400000000000006 9.54 47.753 23.002 M89 0Q71.2 16.02 80.18900000000001 38.626 M138 0Q110.4 24.84 124.33800000000001 59.892 M197 0Q157.60000000000002 35.46 177.497 85.498"/><path transform="rotate(25.714285714285715)" d="M0 0H260 M25 0Q20 4.5 22.525000000000002 10.85 M53 0Q42.400000000000006 9.54 47.753 23.002 M89 0Q71.2 16.02 80.18900000000001 38.626 M138 0Q110.4 24.84 124.33800000000001 59.892 M197 0Q157.60000000000002 35.46 177.497 85.498"/><path transform="rotate(51.42857142857143)" d="M0 0H260 M25 0Q20 4.5 22.525000000000002 10.85 M53 0Q42.400000000000006 9.54 47.753 23.002 M89 0Q71.2 16.02 80.18900000000001 38.626 M138 0Q110.4 24.84 124.33800000000001 59.892 M197 0Q157.60000000000002 35.46 177.497 85.498"/><path transform="rotate(77.14285714285714)" d="M0 0H260 M25 0Q20 4.5 22.525000000000002 10.85 M53 0Q42.400000000000006 9.54 47.753 23.002 M89 0Q71.2 16.02 80.18900000000001 38.626 M138 0Q110.4 24.84 124.33800000000001 59.892 M197 0Q157.60000000000002 35.46 177.497 85.498"/><path transform="rotate(102.85714285714286)" d="M0 0H260 M25 0Q20 4.5 22.525000000000002 10.85 M53 0Q42.400000000000006 9.54 47.753 23.002 M89 0Q71.2 16.02 80.18900000000001 38.626 M138 0Q110.4 24.84 124.33800000000001 59.892 M197 0Q157.60000000000002 35.46 177.497 85.498"/><path transform="rotate(128.57142857142858)" d="M0 0H260 M25 0Q20 4.5 22.525000000000002 10.85 M53 0Q42.400000000000006 9.54 47.753 23.002 M89 0Q71.2 16.02 80.18900000000001 38.626 M138 0Q110.4 24.84 124.33800000000001 59.892 M197 0Q157.60000000000002 35.46 177.497 85.498"/><path transform="rotate(154.28571428571428)" d="M0 0H260 M25 0Q20 4.5 22.525000000000002 10.85 M53 0Q42.400000000000006 9.54 47.753 23.002 M89 0Q71.2 16.02 80.18900000000001 38.626 M138 0Q110.4 24.84 124.33800000000001 59.892 M197 0Q157.60000000000002 35.46 177.497 85.498"/><path transform="rotate(180)" d="M0 0H260 M25 0Q20 4.5 22.525000000000002 10.85 M53 0Q42.400000000000006 9.54 47.753 23.002 M89 0Q71.2 16.02 80.18900000000001 38.626 M138 0Q110.4 24.84 124.33800000000001 59.892 M197 0Q157.60000000000002 35.46 177.497 85.498"/><path transform="rotate(205.71428571428572)" d="M0 0H260 M25 0Q20 4.5 22.525000000000002 10.85 M53 0Q42.400000000000006 9.54 47.753 23.002 M89 0Q71.2 16.02 80.18900000000001 38.626 M138 0Q110.4 24.84 124.33800000000001 59.892 M197 0Q157.60000000000002 35.46 177.497 85.498"/><path transform="rotate(231.42857142857142)" d="M0 0H260 M25 0Q20 4.5 22.525000000000002 10.85 M53 0Q42.400000000000006 9.54 47.753 23.002 M89 0Q71.2 16.02 80.18900000000001 38.626 M138 0Q110.4 24.84 124.33800000000001 59.892 M197 0Q157.60000000000002 35.46 177.497 85.498"/><path transform="rotate(257.14285714285717)" d="M0 0H260 M25 0Q20 4.5 22.525000000000002 10.85 M53 0Q42.400000000000006 9.54 47.753 23.002 M89 0Q71.2 16.02 80.18900000000001 38.626 M138 0Q110.4 24.84 124.33800000000001 59.892 M197 0Q157.60000000000002 35.46 177.497 85.498"/><path transform="rotate(282.85714285714283)" d="M0 0H260 M25 0Q20 4.5 22.525000000000002 10.85 M53 0Q42.400000000000006 9.54 47.753 23.002 M89 0Q71.2 16.02 80.18900000000001 38.626 M138 0Q110.4 24.84 124.33800000000001 59.892 M197 0Q157.60000000000002 35.46 177.497 85.498"/><path transform="rotate(308.57142857142856)" d="M0 0H260 M25 0Q20 4.5 22.525000000000002 10.85 M53 0Q42.400000000000006 9.54 47.753 23.002 M89 0Q71.2 16.02 80.18900000000001 38.626 M138 0Q110.4 24.84 124.33800000000001 59.892 M197 0Q157.60000000000002 35.46 177.497 85.498"/><path transform="rotate(334.2857142857143)" d="M0 0H260 M25 0Q20 4.5 22.525000000000002 10.85 M53 0Q42.400000000000006 9.54 47.753 23.002 M89 0Q71.2 16.02 80.18900000000001 38.626 M138 0Q110.4 24.84 124.33800000000001 59.892 M197 0Q157.60000000000002 35.46 177.497 85.498"/>
+</g><g transform="translate(120 0)"><g class="swing">
+<path d="M0 -30V49" stroke="#ffefd6" stroke-width="2"/>
+<g transform="translate(0 75)" fill="#010914" stroke="#010914" stroke-linejoin="miter">
+<path d="M0-33Q20-15 10 1L6 7L8 16L0 27L-8 16L-6 7L-10 1Q-20-15 0-33"/>
+<path transform="scale(1 1)" d="M5-4L22-23L23-45L29-24L9 4M8-1L42-23L35-38L50-22L9 9M7 6L42 4L31 42L35 11L7 13M7 12L26 21L13 55L19 25L3 16"/><path transform="scale(-1 1)" d="M5-4L22-23L23-45L29-24L9 4M8-1L42-23L35-38L50-22L9 9M7 6L42 4L31 42L35 11L7 13M7 12L26 21L13 55L19 25L3 16"/>
+<path d="M-6-16L0-24L6-16L0-6Z" fill="#f42734"/></g></g></g>
+<g transform="translate(1082 76)"><circle r="85" fill="url(#glow)" class="pulse"/>
+<g fill="none"><circle r="60" stroke="#ffba39" stroke-width="2" stroke-dasharray="84 5 9 7 14 7" class="spin"/>
+<circle r="53" stroke="#a42a19" stroke-width="8"/><circle r="53" stroke="#ffba39" stroke-width="5" stroke-dasharray="21 7" class="spin"/>
+<circle r="43" stroke="#051325" stroke-width="13"/><circle r="43" stroke="#60edff" stroke-width="10" stroke-dasharray="13 4" class="spin" style="animation-direction:reverse"/>
+<circle r="33" stroke="#bfffff" stroke-width="2"/><circle r="29" stroke="#051325" stroke-width="5"/>
+<path d="M-24-14H24L0 26Z" fill="#fff" stroke="#60edff" stroke-width="4" stroke-linejoin="round"/></g></g>
+<path stroke="#60edff" stroke-width="3" d="M245 135H880L951 0" fill="none" stroke-dasharray="140 560" style="animation:travel 6s linear infinite"/>
+<g text-anchor="middle">
+<text x="603" y="72" font-size="48" class="big" color="#c91b29">FULL-STACK DEVELOPER</text>
+<text x="600" y="68" font-size="48" class="big" color="#ffefd6">FULL-STACK DEVELOPER</text>
+<text x="600" y="112" font-size="26" class="mono" style="fill:#60edff">MCA @ RVCE  /  BENGALURU, IN</text>
+</g>
+</svg>

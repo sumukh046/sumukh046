@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="82" viewBox="0 0 390 82" role="img" aria-labelledby="title">
+<title id="title">ALL REPOS</title>
+<defs>
+<pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(25)"><circle cx="5" cy="5" r="3" fill="#010814"/></pattern>
+<radialGradient id="glow"><stop stop-color="#deffff"/><stop offset=".4" stop-color="#25ddff" stop-opacity=".65"/><stop offset="1" stop-color="#00aaff" stop-opacity="0"/></radialGradient>
+</defs>
+<style>
+text{font-family:Arial,Helvetica,sans-serif;font-weight:700;fill:#ffefd6}
+.big{font-weight:900;font-style:italic;stroke:currentColor;stroke-width:1.6;fill:currentColor;letter-spacing:-1px}
+.mono{font-family:Consolas,'Liberation Mono',monospace;letter-spacing:2px}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes charge{50%{opacity:.43}}
+@keyframes travel{to{stroke-dashoffset:-1400}}
+@keyframes bob{50%{transform:translateY(-7px)}}
+.spin{animation:spin 15s linear infinite}
+.pulse{animation:charge 3s ease-in-out infinite}
+.bob{animation:bob 4s ease-in-out infinite}
+.arrow{animation:link 4s ease-in-out infinite}@keyframes link{0%,75%,100%{transform:none}85%{transform:translate(5px,-5px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+
+<path fill="#f42734" d="M0 0H390L356 82H0Z"/>
+<path fill="url(#dots)" opacity=".38" d="M0 0H47L12 82H0Z"/>
+<g transform="translate(46 20)"><path d="M7 8V25Q7 33 15 33H26M7 25Q7 17 26 17V9" fill="none" stroke="#051325" stroke-width="4"/><g fill="#051325"><circle cx="7" cy="5" r="6"/><circle cx="26" cy="5" r="6"/><circle cx="28" cy="33" r="6"/></g></g>
+<text x="192" y="52" text-anchor="middle" font-size="32" class="big" color="#051325">ALL REPOS</text>
+<g transform="translate(312 43)"><path d="M-12 12L12-12M-10-12H12V10" stroke="#051325" fill="none" stroke-width="5" class="arrow"/></g>
+</svg>

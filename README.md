@@ -1,38 +1,23 @@
 <div align="center">
-  <img src="./assets/banner.svg" alt="Sumukh, Full-Stack Developer" width="100%">
+  <img src="./assets/cover.webp" alt="Sumukh V | Spider-Man and Iron Man inspired cover with a web above the skyline and a glowing arc reactor" width="100%">
+  <img src="./assets/identity.svg" alt="Full-stack developer · MCA at RV College of Engineering · Bengaluru, India" width="100%">
 </div>
 
-<div align="center">
-  <img src="./assets/stack.svg" alt="Tech stack: HTML, CSS, JavaScript, Firebase, Netlify, GitHub, Ubuntu, Python, SQL, Power BI, DAX. Learning Node.js, Express and PostgreSQL." width="100%">
-</div>
+<p align="center">
+  <a href="https://github.com/sumukh046?tab=repositories"><img src="./assets/btn-repos.svg" width="32%" alt="All repositories"></a>
+  <a href="https://github.com/sumukh046/portfolio"><img src="./assets/btn-portfolio.svg" width="32%" alt="Portfolio source"></a>
+  <a href="https://github.com/sumukh046/sumukh046"><img src="./assets/btn-source.svg" width="32%" alt="Source for this profile README"></a>
+</p>
 
-<div align="center">
-  <img src="./assets/terminal.svg" alt="Terminal card: who I am, my stack and what I am learning" width="100%">
-</div>
+I’m **Sumukh**. I build web apps for the people behind the counter. For **Kadamba Hotels**, I built a kiosk that sends orders to the kitchen once the customer has paid. At **Seek Research**, I used Python and SQL to clean up data for Power BI dashboards.
 
-<img src="./assets/heading-projects.svg" alt="Featured projects" width="100%">
+<p align="center">
+  <a href="https://github.com/sumukh046/portfolio"><img src="./assets/card-portfolio.svg" width="379" alt="Portfolio • My development and data projects. View source."></a>
+  <a href="https://github.com/sumukh046/sumukha-erp-system"><img src="./assets/card-erp.svg" width="379" alt="iSumukha ERP • Staff attendance and automatic GST invoicing for Sumukha Facilitators. View source."></a>
+</p>
 
-<div align="center">
-  <a href="https://github.com/sumukh046?tab=repositories"><img src="./assets/card-erp.svg" alt="Sumukha ERP: employee management and GST invoice module" width="49%"></a>
-  <a href="https://github.com/sumukh046/portfolio"><img src="./assets/card-portfolio.svg" alt="Portfolio: my personal portfolio site" width="49%"></a>
-</div>
+<img src="./assets/stack.svg" width="100%" alt="Tech stack • React, JavaScript, HTML, CSS, Python, FastAPI, PostgreSQL, Docker, SQL, Pandas, Power BI and DAX">
 
-<div align="center">
-  <a href="https://github.com/sumukh046?tab=repositories"><img src="./assets/card-repos.svg" alt="More on GitHub: browse all my repositories" width="100%"></a>
-</div>
+<img src="./assets/contrib.svg" width="100%" alt="My GitHub contribution calendar for the past year, current streak, longest streak and busiest weekday">
 
-<img src="./assets/heading-experience.svg" alt="Experience" width="100%">
-
-<div align="center">
-  <img src="./assets/card-experience.svg" alt="Data Analyst Intern: dashboards and reports with Power BI, DAX, Python and SQL" width="100%">
-</div>
-
-<img src="./assets/heading-contact.svg" alt="Get in touch" width="100%">
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="52"></a>
-  <a href="mailto:YOUR-EMAIL@example.com"><img src="./assets/btn-email.svg" alt="Email" height="52"></a>
-  <a href="YOUR-PORTFOLIO-URL"><img src="./assets/btn-portfolio.svg" alt="Portfolio" height="52"></a>
-</div>
-
-<img src="./assets/footer.svg" alt="Thanks for stopping by" width="100%">
+<img src="./assets/skyline.svg" width="100%" alt="">
