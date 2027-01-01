@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="375" viewBox="0 0 1200 375" role="img" aria-labelledby="t">
-<title id="t">699 contributions in the last year, current streak 1 days, longest streak 14 days</title>
+<title id="t">699 contributions in the last year, current streak 1 day, longest streak 14 days</title>
 <style>
 .c0{fill:#203249}.c1{fill:#97233b}.c2{fill:#ff3939}.c3{fill:#ffb937}.c4{fill:#75f6ff}
 
@@ -11,6 +11,23 @@ text{font: bold 19px Consolas,'Liberation Mono',monospace;fill:#c1d6e8}
 .ring{animation:glow 1.7s ease-in-out infinite alternate}
 @keyframes glow{from{stroke-opacity:.15}to{stroke-opacity:1}}
 @keyframes scan{0%{transform:translateX(-100px)}85%,100%{transform:translateX(1300px)}}
+
+.register{animation:register 7.6s steps(1,end) 4.35s infinite}
+.tear{opacity:0;animation:tear 7.6s steps(1,end) 4.35s infinite}
+@keyframes register{
+  0%,18%,21%,100%{transform:none;text-shadow:none}
+  16%{transform:translateX(1px);text-shadow:-3px 1px #00faff,3px -1px #ff0062}
+  17%{transform:translate(-2px,1px);text-shadow:5px -1px #00eaff,-4px 1px #ff0062}
+  19%{transform:translateX(2px);text-shadow:-5px 0 #00eaff,5px 0 #ff0062}
+  20%{transform:none;text-shadow:-2px 0 #00eaff,2px 0 #ff0062}
+}
+@keyframes tear{
+  0%,18%,21%,100%{opacity:0}
+  16%{opacity:1;transform:translateX(9px)}
+  17%{opacity:1;transform:translateX(-12px)}
+  19%{opacity:1;transform:translateX(15px)}
+  20%{opacity:.6;transform:translateX(-5px)}
+}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}.scan{display:none}}
 </style>
 <defs>
@@ -22,7 +39,9 @@ text{font: bold 19px Consolas,'Liberation Mono',monospace;fill:#c1d6e8}
 <path d="M0 0H520L453 118H0Z" fill="url(#dots)"/>
 <path d="M0 0L165 118M0 0L70 118M0 0L328 118M0 0L433 44M0 96Q15 73 48 80Q51 61 93 67Q93 45 137 49Q135 27 171 17M0 55Q6 45 25 43Q30 34 48 34Q51 21 75 27Q75 15 96 10" stroke="#ffeacc" stroke-width="2" fill="none" opacity=".21"/>
 <path d="M529 0L462 118M539 0L472 118" stroke="#ffc044" stroke-width="4"/>
-<text x="46" y="58" class="title">CONTRIBUTIONS</text>
+<clipPath id="band"><path d="M0 37h1200v5H0z M0 53h1200v2H0z"/></clipPath>
+<g class="register"><text x="46" y="58" class="title">CONTRIBUTIONS</text></g>
+<g clip-path="url(#band)" aria-hidden="true"><g class="tear" opacity="0"><text x="46" y="58" class="title">CONTRIBUTIONS</text></g></g>
 <text x="48" y="93" style="fill:#fff0d7;font-size:24px">699 in the last year</text>
 <text x="630" y="55" class="stat" text-anchor="middle">1 day</text><text x="630" y="87" text-anchor="middle" style="fill:#ff7775">CURRENT STREAK</text>
 <text x="845" y="55" class="stat" text-anchor="middle">14 days</text><text x="845" y="87" text-anchor="middle" style="fill:#ffbf48">BEST STREAK</text>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 98" width="1200" height="98" role="img" aria-labelledby="title">
+<title id="title">Experience</title>
+<defs>
+  <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(25)"><circle cx="5" cy="5" r="3" fill="#010814"/></pattern>
+  <linearGradient id="voltage"><stop stop-color="#05639a"/><stop offset="1" stop-color="#64ffff"/></linearGradient>
+</defs>
+<style>
+text{font:bold 29px Arial,Helvetica,sans-serif;fill:#ffefd6}
+.label{font:bold 25px Consolas,'Liberation Mono',monospace;letter-spacing:1px;fill:currentColor}
+.head{font:italic 900 48px Arial,Helvetica,sans-serif;stroke:currentColor;fill:currentColor;stroke-width:1.8;letter-spacing:-1px}
+.surge{animation:trace 4s linear infinite}
+@keyframes trace{to{stroke-dashoffset:-750}}
+
+.register{animation:register 7.6s steps(1,end) 2.4s infinite}
+.tear{opacity:0;animation:tear 7.6s steps(1,end) 2.4s infinite}
+@keyframes register{
+  0%,18%,21%,100%{transform:none;text-shadow:none}
+  16%{transform:translateX(1px);text-shadow:-3px 1px #00faff,3px -1px #ff0062}
+  17%{transform:translate(-2px,1px);text-shadow:5px -1px #00eaff,-4px 1px #ff0062}
+  19%{transform:translateX(2px);text-shadow:-5px 0 #00eaff,5px 0 #ff0062}
+  20%{transform:none;text-shadow:-2px 0 #00eaff,2px 0 #ff0062}
+}
+@keyframes tear{
+  0%,18%,21%,100%{opacity:0}
+  16%{opacity:1;transform:translateX(9px)}
+  17%{opacity:1;transform:translateX(-12px)}
+  19%{opacity:1;transform:translateX(15px)}
+  20%{opacity:.6;transform:translateX(-5px)}
+}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="100%" height="100%" fill="#051325"/>
+<path fill="#f42734" d="M0 0H469L408 98H0Z M490 0H501L440 98H429Z"/>
+<path fill="url(#dots)" opacity=".29" d="M0 0H125L58 98H0Z"/>
+<text class="head" color="#81142c" x="43" y="69">EXPERIENCE</text>
+<clipPath id="band"><path d="M0 40h1200v6H0z M0 59h1200v2H0z"/></clipPath>
+<g class="register"><text class="head" color="#ffefd6" x="39" y="65">EXPERIENCE</text></g>
+<g clip-path="url(#band)" aria-hidden="true"><g class="tear" opacity="0"><text class="head" color="#ffefd6" x="39" y="65">EXPERIENCE</text></g></g>
+<g transform="translate(0 0)">
+ <path d="M1200 0H1052L990 98H1200Z" fill="#ffba39"/>
+ <path d="M1200 0H1052L990 98H1200Z" fill="url(#dots)" opacity=".5"/>
+ <path d="M1180-2L1204 90M1180-2L1140 98M1180-2L1035 98M1180-2L1029 25M1078 17Q1104 24 1090 59Q1127 39 1150 72Q1173 45 1198 59M1122 9Q1139 13 1130 32Q1150 21 1163 40Q1174 27 1191 32" stroke="#ffefd6" stroke-width="2" fill="none"/>
+ <path d="M962 98L1024 0M944 98L1006 0" stroke="#ffba39" stroke-width="6"/>
+</g>
+<path stroke="url(#voltage)" stroke-width="4" fill="none" d="M494 52H620l45-22-19 36 55-26-16 21 31-9H950"/>
+<path class="surge" stroke-dasharray="115 635" stroke-width="5" stroke="#e0ffff" fill="none" d="M494 52H620l45-22-19 36 55-26-16 21 31-9H950"/>
+</svg>

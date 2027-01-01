@@ -86,8 +86,10 @@ def draw_calendar(levels, total, cur, longest, busiest):
     pitch, size = 20, 16
     left, top = (1200 - weeks * pitch) // 2 + 28, 171
     palette = "".join(f".c{i}{{fill:{color}}}" for i, color in enumerate(LEVEL_COLORS))
+    current_label = f"{cur} day" + ("s" if cur != 1 else "")
+    best_label = f"{longest} day" + ("s" if longest != 1 else "")
     out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="375" viewBox="0 0 1200 375" role="img" aria-labelledby="t">',
-           f'<title id="t">{total} contributions in the last year, current streak {cur} days, longest streak {longest} days</title>',
+           f'<title id="t">{total} contributions in the last year, current streak {current_label}, longest streak {best_label}</title>',
            '<style>', palette, """
 text{font: bold 19px Consolas,'Liberation Mono',monospace;fill:#c1d6e8}
 .title{font:italic 900 40px Arial,sans-serif;fill:#fff0d7;stroke:#fff0d7;stroke-width:1}
@@ -97,6 +99,23 @@ text{font: bold 19px Consolas,'Liberation Mono',monospace;fill:#c1d6e8}
 .ring{animation:glow 1.7s ease-in-out infinite alternate}
 @keyframes glow{from{stroke-opacity:.15}to{stroke-opacity:1}}
 @keyframes scan{0%{transform:translateX(-100px)}85%,100%{transform:translateX(1300px)}}
+
+.register{animation:register 7.6s steps(1,end) 4.35s infinite}
+.tear{opacity:0;animation:tear 7.6s steps(1,end) 4.35s infinite}
+@keyframes register{
+  0%,18%,21%,100%{transform:none;text-shadow:none}
+  16%{transform:translateX(1px);text-shadow:-3px 1px #00faff,3px -1px #ff0062}
+  17%{transform:translate(-2px,1px);text-shadow:5px -1px #00eaff,-4px 1px #ff0062}
+  19%{transform:translateX(2px);text-shadow:-5px 0 #00eaff,5px 0 #ff0062}
+  20%{transform:none;text-shadow:-2px 0 #00eaff,2px 0 #ff0062}
+}
+@keyframes tear{
+  0%,18%,21%,100%{opacity:0}
+  16%{opacity:1;transform:translateX(9px)}
+  17%{opacity:1;transform:translateX(-12px)}
+  19%{opacity:1;transform:translateX(15px)}
+  20%{opacity:.6;transform:translateX(-5px)}
+}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}.scan{display:none}}
 </style>
 <defs>
@@ -108,11 +127,13 @@ text{font: bold 19px Consolas,'Liberation Mono',monospace;fill:#c1d6e8}
 <path d="M0 0H520L453 118H0Z" fill="url(#dots)"/>
 <path d="M0 0L165 118M0 0L70 118M0 0L328 118M0 0L433 44M0 96Q15 73 48 80Q51 61 93 67Q93 45 137 49Q135 27 171 17M0 55Q6 45 25 43Q30 34 48 34Q51 21 75 27Q75 15 96 10" stroke="#ffeacc" stroke-width="2" fill="none" opacity=".21"/>
 <path d="M529 0L462 118M539 0L472 118" stroke="#ffc044" stroke-width="4"/>
-<text x="46" y="58" class="title">CONTRIBUTIONS</text>""",
+<clipPath id="band"><path d="M0 37h1200v5H0z M0 53h1200v2H0z"/></clipPath>
+<g class="register"><text x="46" y="58" class="title">CONTRIBUTIONS</text></g>
+<g clip-path="url(#band)" aria-hidden="true"><g class="tear" opacity="0"><text x="46" y="58" class="title">CONTRIBUTIONS</text></g></g>""",
            f'<text x="48" y="93" style="fill:#fff0d7;font-size:24px">{total:,} in the last year</text>']
     for i, (value, label, color) in enumerate([
-        (f"{cur} day" + ("s" if cur != 1 else ""), "CURRENT STREAK", "#ff7775"),
-        (f"{longest} day" + ("s" if longest != 1 else ""), "BEST STREAK", "#ffbf48"),
+        (current_label, "CURRENT STREAK", "#ff7775"),
+        (best_label, "BEST STREAK", "#ffbf48"),
         (busiest, "BUSIEST DAY", "#75f6ff"),
     ]):
         x = 630 + 215 * i
